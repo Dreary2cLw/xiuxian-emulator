@@ -1900,22 +1900,24 @@
         "type": "select",
         "value": "campaign_main",
         "option": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ],
         "option_cn": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_en": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_jp": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_tw": [
           "event_20261022_cn"
         ],
         "option_bold": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ]
       },
       "Mode": {
@@ -2551,22 +2553,24 @@
         "type": "select",
         "value": "campaign_main",
         "option": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ],
         "option_cn": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_en": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_jp": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_tw": [
           "event_20261022_cn"
         ],
         "option_bold": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ]
       },
       "Mode": {
@@ -2946,22 +2950,24 @@
         "type": "select",
         "value": "campaign_main",
         "option": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ],
         "option_cn": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_en": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_jp": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_tw": [
           "event_20261022_cn"
         ],
         "option_bold": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ]
       },
       "Mode": {
@@ -4732,22 +4738,24 @@
         "type": "select",
         "value": "campaign_main",
         "option": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ],
         "option_cn": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_en": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_jp": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_tw": [
           "event_20261022_cn"
         ],
         "option_bold": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ]
       },
       "Mode": {
@@ -5144,22 +5152,24 @@
         "type": "select",
         "value": "campaign_main",
         "option": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ],
         "option_cn": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_en": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_jp": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_tw": [
           "event_20261022_cn"
         ],
         "option_bold": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ]
       },
       "Mode": {
@@ -5556,22 +5566,24 @@
         "type": "select",
         "value": "campaign_main",
         "option": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ],
         "option_cn": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_en": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_jp": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_tw": [
           "event_20261022_cn"
         ],
         "option_bold": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ]
       },
       "Mode": {
@@ -5968,22 +5980,24 @@
         "type": "select",
         "value": "campaign_main",
         "option": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ],
         "option_cn": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_en": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_jp": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_tw": [
           "event_20261022_cn"
         ],
         "option_bold": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ]
       },
       "Mode": {
@@ -6370,22 +6384,24 @@
         "type": "select",
         "value": "campaign_main",
         "option": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ],
         "option_cn": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_en": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_jp": [
-          "event_20261022_cn"
+          "event_20261203_cn"
         ],
         "option_tw": [
           "event_20261022_cn"
         ],
         "option_bold": [
-          "event_20261022_cn"
+          "event_20261022_cn",
+          "event_20261203_cn"
         ]
       },
       "Mode": {
