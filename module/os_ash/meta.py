@@ -82,12 +82,8 @@ class Meta(UI, MapEventHandler):
         return False
 
 
-def _server_support():
-    return server.server in ['cn', 'en', 'jp', 'tw']
-
-
 def _server_support_dossier_auto_attack():
-    return server.server in ['cn', 'en']
+    return server.server in ['cn', 'en', 'tw']
 
 
 class OpsiAshBeacon(Meta):
@@ -132,7 +128,7 @@ class OpsiAshBeacon(Meta):
                 elif self.appear(DOSSIER_LIST, offset=(20, 20)):
                     self._meta_category = "dossier"
                 self._handle_ash_beacon_reward()
-                if not self._meta_category in self._meta_receive:
+                if self._meta_category not in self._meta_receive:
                     self._meta_receive.append(self._meta_category)
                 # Check other tasks after kill a meta
                 self.config.check_task_switch()
@@ -208,7 +204,7 @@ class OpsiAshBeacon(Meta):
         """
         if self.appear(BEACON_LIST, offset=(20, 20)):
             # Enable OneHitMode and had attack this meta
-            if _server_support() and self.config.OpsiAshBeacon_OneHitMode:
+            if self.config.OpsiAshBeacon_OneHitMode:
                 damage = self._get_meta_damage()
                 if damage > 0:
                     logger.info('Enable OneHitMode and meta damage is ' + str(damage) + ', check after 30 minutes')
@@ -388,8 +384,7 @@ class OpsiAshBeacon(Meta):
                 logger.info('Select beacon entrance into')
                 return True
             # Dossier
-            if _server_support() \
-                    and self.config.OpsiAshBeacon_AttackMode == 'current_dossier' \
+            if self.config.OpsiAshBeacon_AttackMode == 'current_dossier' \
                     and self._check_dossier_point():
                 if self.appear_then_click(META_MAIN_DOSSIER_ENTRANCE, offset=(20, 20), interval=2):
                     logger.info('Select dossier entrance into')
@@ -404,8 +399,7 @@ class OpsiAshBeacon(Meta):
                 logger.info('Begin a beacon')
             return True
         # Page dossier
-        elif _server_support() \
-                and self.appear(DOSSIER_LIST, offset=(20, 20), interval=2):
+        elif self.appear(DOSSIER_LIST, offset=(20, 20), interval=2):
             if self.config.OpsiAshBeacon_AttackMode == 'current_dossier' \
                     and self._check_dossier_point():
                 if self.appear_then_click(META_BEGIN_ENTRANCE, offset=(20, 20), interval=2):
@@ -489,8 +483,6 @@ class OpsiAshBeacon(Meta):
 
     def _begin_beacon(self):
         logger.hr('Meta Beacon Attack')
-        if not _server_support():
-            logger.info("Server not support dossier beacon and OneHitMode, please contact the developer.")
         self._ensure_meta_page()
         self._attack_meta()
 
